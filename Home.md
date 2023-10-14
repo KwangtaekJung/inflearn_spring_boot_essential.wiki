@@ -1,4 +1,4 @@
-**https://github.com/KwangtaekJung/KwangtaekJung.github.io/wiki**
+**[My Wiki Home](https://github.com/KwangtaekJung/KwangtaekJung.github.io/wiki)**
 
 - 커리큘럼 총 107개 (15시간 45분의 수업)
 
